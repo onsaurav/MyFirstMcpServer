@@ -1,0 +1,66 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\workspace\\practice\\MyFirstMcpServer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8B43BAC2-7804-4D0F-8F1E-1DE0C8BB719E}|MyFirstMcpServer\\MyFirstMcpServer.csproj|d:\\workspace\\practice\\myfirstmcpserver\\myfirstmcpserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B43BAC2-7804-4D0F-8F1E-1DE0C8BB719E}|MyFirstMcpServer\\MyFirstMcpServer.csproj|solutionrelative:myfirstmcpserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B43BAC2-7804-4D0F-8F1E-1DE0C8BB719E}|MyFirstMcpServer\\MyFirstMcpServer.csproj|d:\\workspace\\practice\\myfirstmcpserver\\myfirstmcpserver\\tools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B43BAC2-7804-4D0F-8F1E-1DE0C8BB719E}|MyFirstMcpServer\\MyFirstMcpServer.csproj|solutionrelative:myfirstmcpserver\\tools.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Tools.cs",
+              "DocumentMoniker": "D:\\workspace\\practice\\MyFirstMcpServer\\MyFirstMcpServer\\Tools.cs",
+              "RelativeDocumentMoniker": "MyFirstMcpServer\\Tools.cs",
+              "ToolTip": "D:\\workspace\\practice\\MyFirstMcpServer\\MyFirstMcpServer\\Tools.cs",
+              "RelativeToolTip": "MyFirstMcpServer\\Tools.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAUAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T10:49:59.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\workspace\\practice\\MyFirstMcpServer\\MyFirstMcpServer\\Program.cs",
+              "RelativeDocumentMoniker": "MyFirstMcpServer\\Program.cs",
+              "ToolTip": "D:\\workspace\\practice\\MyFirstMcpServer\\MyFirstMcpServer\\Program.cs",
+              "RelativeToolTip": "MyFirstMcpServer\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-24T10:42:30.816Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

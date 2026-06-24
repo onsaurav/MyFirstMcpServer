@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "MyFirstMcpServer": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

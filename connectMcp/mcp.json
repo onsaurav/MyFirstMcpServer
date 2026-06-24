@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "myFirstMcp": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": ["run", "--no-launch-profile", "--project", "D:\\workspace\\practice\\MyFirstMcpServer\\MyFirstMcpServer\\MyFirstMcpServer.csproj"]
+    }
+  }
+}
+    
